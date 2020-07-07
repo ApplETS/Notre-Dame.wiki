@@ -36,5 +36,17 @@ If you are more the old school type you can run the following command line:
 flutter pub run intl_utils:generate
 ```
 
+## Use one of the translated text
+To use the text you just add or one of the other text already translated, you need to use the `AppIntl` class. You can find an example to get the value of `title_dashboard`:
+
+```dart
+import 'package:notredame/generated/l10n.dart'
+
+class ExampleLocalizedWidget extends StatelessWidget {
+    @override
+    Widget build(BuildContext context) => Text(AppIntl.of(context).title_dashboard);
+}
+```
+
 ## Thanks to
 We thanks a lot [Localizeky](https://localizely.com/) for developing and maintaining this plugin and package!
