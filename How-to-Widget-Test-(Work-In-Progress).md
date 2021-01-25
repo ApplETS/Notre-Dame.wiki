@@ -49,4 +49,5 @@ ServiceName setupServiceNameMock() {
 ```
 
 ### 3. Use the mock into a test file!
-To use the mock you just add you just need to call added in the last point!
+
+**To complete.**
