@@ -29,18 +29,18 @@ If your text can be personalized for example "Welcome NAME_OF_THE_USER", use thi
 :warning: Please don't forget to add the french version of your text. :warning:
 
 ## Generate classes used for the internalization
-If you are using VSCode, Intellij or Android Studio you can use the [Flutter_intl](https://plugins.jetbrains.com/plugin/13666-flutter-intl) plugin! Just modify the `arb` and that's all! 😄 
-
-If you are more the old school type you can run the following command line:
+Nothing more simple! Just run:
 ```bash
-flutter pub run intl_utils:generate
+flutter pub get
 ```
+
+And that is all! Go check under `.dart_tool/flutter_gen/gen_l10n/` if you see some dart classes.
 
 ## Use one of the translated text
 To use the text you just add or one of the other text already translated, you need to use the `AppIntl` class. You can find an example to get the value of `title_dashboard`:
 
 ```dart
-import 'package:notredame/generated/l10n.dart'
+import 'package:flutter_gen/gen_l10n/app_localizations.dart'
 
 class ExampleLocalizedWidget extends StatelessWidget {
     @override
@@ -48,5 +48,4 @@ class ExampleLocalizedWidget extends StatelessWidget {
 }
 ```
 
-## Thanks to
-We thanks a lot [Localizeky](https://localizely.com/) for developing and maintaining this plugin and package!
+If you need to access the `AppIntl` from the `core` folder, you will need to bring AppIntl from the UI side, for an example you can check `LoginViewModel` ([here](https://github.com/ApplETS/Notre-Dame/blob/master/lib/core/viewmodels/login_viewmodel.dart))
