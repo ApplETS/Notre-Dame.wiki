@@ -49,3 +49,15 @@ class ExampleLocalizedWidget extends StatelessWidget {
 ```
 
 If you need to access the `AppIntl` from the `core` folder, you will need to bring AppIntl from the UI side, for an example you can check `LoginViewModel` ([here](https://github.com/ApplETS/Notre-Dame/blob/master/lib/core/viewmodels/login_viewmodel.dart))
+
+### Use a placeholder function
+To use a field with a placeholder, you will see that your `AppIntl.of(context)` will contain a definition for a function where you can pass one or many `Object` parameter (that will be read as a string).
+```dart
+import 'package:flutter_gen/gen_l10n/app_localizations.dart'
+
+class ExampleLocalizedWidget extends StatelessWidget {
+    @override
+    Widget build(BuildContext context) => Text(AppIntl.of(context).message_title('Here is my message'));
+    // When the app is set in english this will render as: YOUR MESSAGE Here is my message
+}
+```
