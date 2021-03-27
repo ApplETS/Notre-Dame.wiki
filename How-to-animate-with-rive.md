@@ -1,4 +1,3 @@
-# Animation using Rive
 A service has been created to simplify the starting and the initialization of the animation. You can use the service in a viewmodel like that:
 ```dart
 class MyCustomViewModel extends BaseViewModel {
