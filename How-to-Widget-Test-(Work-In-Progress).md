@@ -23,6 +23,26 @@ import 'package:notredame/core/services/service_file.dart';
 // Mock for the NAME OF THE SERVICE service
 class NameOfTheServiceMock extends Mock implements NameOfTheService {}
 ```
+It's also possible to create a mock that will stub a function. Stubbing is a mock behavior when a test function wants to expect a specific return from a function (or an exception). We can stub a function like [this example](https://github.com/ApplETS/Notre-Dame/blob/master/test/mock/services/preferences_service_mock.dart) from :
+```dart
+// FLUTTER / DART / THIRD-PARTIES
+import 'package:mockito/mockito.dart';
+
+// CONSTANT
+import 'package:notredame/core/constants/preferences_flags.dart';
+
+// SERVICE
+import 'package:notredame/core/services/preferences_service.dart';
+
+class PreferencesServiceMock extends Mock implements PreferencesService {
+  /// Stub the answer of [setString] when the [flag] is used.
+  static void stubSetString(PreferencesServiceMock mock, PreferencesFlag flag,
+      {bool toReturn = true}) {
+    when(mock.setString(flag, any)).thenAnswer((_) async => toReturn);
+  }
+}
+```
+Now if this method is called, the `bool toReturn` passed in parameter will be returned everytime the mock call `setString` on any flag.
 
 ### 2. Add the function to register this service
 We are using [GetIt](https://pub.dev/packages/get_it) as service locator, so if the widget to test use services these had to be registered into the [locator](https://github.com/ApplETS/Notre-Dame/blob/master/lib/locator.dart) and so the mocked services! To register a mock on demands you have to add a new function into the [helpers](https://github.com/ApplETS/Notre-Dame/blob/master/test/helpers.dart) file following this template:
