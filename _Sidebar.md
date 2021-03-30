@@ -1,6 +1,6 @@
 [Home](https://github.com/ApplETS/Notre-Dame/wiki)
 
-[Installation](https://github.com/ApplETS/Notre-Dame/wiki)
+[Installation](https://github.com/ApplETS/Notre-Dame/wiki/Installation)
 
 How To :
 - [i18n](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
