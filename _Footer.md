@@ -1,1 +1,1 @@
-[Home](https://github.com/ApplETS/Notre-Dame/wiki)  |  [Installation](https://github.com/ApplETS/Notre-Dame/wiki)  |  [How To](https://github.com/ApplETS/Notre-Dame/wiki)
+[Home](https://github.com/ApplETS/Notre-Dame/wiki)  |  [Installation](https://github.com/ApplETS/Notre-Dame/wiki/Installation)  |  [How To](https://github.com/ApplETS/Notre-Dame/wiki)
