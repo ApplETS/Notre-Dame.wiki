@@ -1,3 +1,5 @@
+This page will help you understand how to install your dev environment.
+
 ## Requirements
 
 - Flutter SDK v2.0.0 or higher
