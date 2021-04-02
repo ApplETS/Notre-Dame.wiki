@@ -7,7 +7,7 @@ Notre-Dame is a tool to ease access to ETS student to some of their most viewed 
 
 On this wiki, we will talk about how we develop ÉTS Mobile aka Notre-Dame but also how to maintain it!
 
-### Project Architecture
+### Project Architecture ℹ️ 
 
 Notre-Dame was built using the flutter stacked architecture, [this tutorial](https://www.filledstacks.com/post/flutter-and-provider-architecture-using-stacked/) and the [pub.dev page](https://pub.dev/packages/stacked) would be a great listen/read before first diving into the project. 
 
