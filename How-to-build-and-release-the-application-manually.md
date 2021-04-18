@@ -1,18 +1,14 @@
-This page will explain how to deploy a new version of the application, also we will show you how to build the application in release mode manually for Android and iOS. 
+This page will explain how to build a new version of the application in release mode manually for Android and iOS.
 
-# Deploy a new release of the application using the CI
-
-:warning: WORK IN PROGRESS :warning:
-
-# Build manually
-
-First, make sure to have the latest version of the code then run in a terminal:
+# Step 1: Preparations
+First, make sure to have the latest version of the code and to have decoded the Signets certificate then run in a terminal:
 ```
 $ export GITHUB_API_TOKEN=<Replace with a valid GitHub API token>
 $ export MAPS_API_KEY=<Replace with a valid Google Maps API token>
 $ flutter pub get
 ```
 
+# Step 2: Build
 We will now need to build the application for the targeted OS.
 
 **For Android** run the following:
