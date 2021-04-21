@@ -24,3 +24,6 @@ flutter pub get
 ## Add environment variable for API_KEY
 - To add the Google Maps API token and the GitHub API token, you need to rename the file `.env.template` into `.env`.
 In the `.env` file, you need to paste the Google Maps API TOKEN and the GitHub API TOKEN.
+
+
+#### To build the project in release you can refer to [this page](https://github.com/ApplETS/Notre-Dame/wiki/How-to-build-and-release-the-application-manually), Happy coding! 
