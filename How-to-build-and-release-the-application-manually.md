@@ -13,7 +13,7 @@ We will now need to build the application for the targeted OS.
 
 **For Android** run the following:
 ```
-$ flutter build apk
+$ flutter build apk --bundle-sksl-path scripts\flutter_01.sksl.json
 ```
 You can also replace `apk` by `appbundle` if you prefer to build an appbundle.
 
@@ -25,6 +25,6 @@ $ flutter install
 
 **For iOS** run the following:
 ```
-$ flutter build ios --release --no-codesign
+$ flutter build ios --release --no-codesign --bundle-sksl-path scripts\flutter_01.sksl.json
 ```
 :warning: _The process to install on an iOS device will come shortly._
