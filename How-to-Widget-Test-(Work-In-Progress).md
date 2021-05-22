@@ -71,3 +71,22 @@ ServiceName setupServiceNameMock() {
 ### 3. Use the mock into a test file!
 
 **To complete.**
+
+## Troubleshooting
+In this section we discuss common error that occurs during testing and how to prevent it.
+
+- #### Exception `Could not find a FeatureDiscovery`
+This exception will usually look like that:
+```
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞═══════════════════════════════════════════════════════════
+The following assertion was thrown building IconTheme(color: Color(0x8a000000), size: 24.0):
+Could not find a FeatureDiscovery widget above this context.
+FeatureDiscovery works like an inherited widget. You must wrap your widget tree in it.
+Ensure that all the DescribedFeatureOverlay widgets are below it.
+```
+The best way to get rid of it is by wrapping the FeatureDiscovery widget around the widget you are trying to pump into the test.
+```dart
+await tester.pumpWidget(localizedWidget(child: FeatureDiscovery(child: MoreView())));
+await tester.pumpAndSettle();
+```
