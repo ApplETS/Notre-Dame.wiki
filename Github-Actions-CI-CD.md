@@ -34,3 +34,25 @@ Currently, the main workflow (stored in `.github/workflows/main-workflow.yaml`) 
 **Triggered by**: push into master.
 
 **Description**: TODO
+
+## Release workflow
+
+This workflow (stored in `.github/workflows/release-workflow.yaml`) will send the application for review at the Play Store and App Store. It's currently triggered only when a GitHub release (draft and prerelease are ignored) is published.
+
+### Changelog
+
+By default, the changelog used is stored in the folder `fastlane/metadata` of each platform, but you can configure it using the pipeline! 😄 
+
+Like we said before, the deployment to the store is linked to the publication of a release, and so this is where you can customize the changelog for each language using this template:
+
+```
+## English version
+Your English changelog here
+## End english version
+
+## French version
+Your french changelog here
+## End french version
+```
+
+And when the pipeline will run, it will pick the changelog for each language 🎉 
