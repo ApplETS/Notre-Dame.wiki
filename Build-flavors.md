@@ -12,7 +12,6 @@ This page reference this issue: https://github.com/ApplETS/Notre-Dame/issues/271
 This build flavor, should be the one used to deploy in production the app. It's the standard flavor and it's the one that is downloaded from the store by default.
 
 The App icon is the default one for ÉTSMobile.
-
 <br/>
 <br/>
 
