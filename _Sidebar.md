@@ -4,8 +4,10 @@
 
 [Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
 
+[Build Flavors :cookie:](https://github.com/ApplETS/Notre-Dame/wiki/Build-flavors)
+
 How To :
-- [i18n](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
+- [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
 - [Animate with Rive](https://github.com/ApplETS/Notre-Dame/wiki/How-to-animate-with-rive)
-- [Widget test](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
+- [Widget test :test_tube:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
 - [Build manually the application in release mode](https://github.com/ApplETS/Notre-Dame/wiki/How-to-build-and-release-the-application-manually)
