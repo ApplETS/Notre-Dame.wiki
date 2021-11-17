@@ -41,3 +41,13 @@ The package id will be different from the main app to allow the two app to coexi
 
 ## How it was made
 :warning: Incomplete section :warning:
+
+### Creating the flavors - Android
+
+
+### Creating the flavors - iOS
+
+### App Icons
+To generate the icons, The package the `flutter_launcher_icons: ^0.9.2` and following [this segment](https://pub.dev/packages/flutter_launcher_icons#flavor-support), three files were created against each flavor.
+
+The command `flutter pub run flutter_launcher_icons:main` was then ran to generate every image in the right iOS and android directories.
