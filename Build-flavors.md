@@ -40,14 +40,21 @@ The package id will be different from the main app to allow the two app to coexi
 <br/>
 
 ## How it was made
-:warning: Incomplete section :warning:
+This section presents how the build flavors feature and the beta version were deployed. [This tutorial](https://medium.com/flutter-community/flavoring-flutter-applications-android-ios-ea39d3155346) was mostly followed, but some adjustments were made to make sure it fitted with our need.
 
 ### Creating the flavors - Android
-
+:warning: Incomplete section :warning:
 
 ### Creating the flavors - iOS
+:warning: Incomplete section :warning:
 
 ### App Icons
-To generate the icons, The package the `flutter_launcher_icons: ^0.9.2` and following [this segment](https://pub.dev/packages/flutter_launcher_icons#flavor-support), three files were created against each flavor.
+To generate the icons, The package `flutter_launcher_icons: ^0.9.2` was used. Then, following [this segment](https://pub.dev/packages/flutter_launcher_icons#flavor-support), three files were created against each flavor.
 
-The command `flutter pub run flutter_launcher_icons:main` was then ran to generate every image in the right iOS and android directories.
+The command `flutter pub run flutter_launcher_icons:main` was then run to generate every icon files in the right iOS and android directories.
+
+## Testflight (iOS)
+Testflight has a limit of 100 users at the same time. This means that the beta will be closed source to App|ETS members only on iOS.
+
+## Open Test (Android)
+:warning: Incomplete section :warning:
