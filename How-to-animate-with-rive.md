@@ -1,3 +1,5 @@
+To build the animation you can use the [rive animation builder website](https://rive.app/).
+
 A service has been created to simplify the starting and the initialization of the animation. You can use the service in a viewmodel like that:
 ```dart
 class MyCustomViewModel extends BaseViewModel {
