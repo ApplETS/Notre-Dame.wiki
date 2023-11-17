@@ -23,7 +23,7 @@ To change the privacy policy url link, simply provide a new url in the config `p
 If you want to toggle the fact that we can see the button in more page, set the `privacy_policy_toggle` to either true or false.
 
 ## Service is down
-Service is down provide a way to enable a generalised message to any pages of the app saying the app is down and it can't be used.
+Service is down provide a way to enable a generalized message to any pages of the app saying the app is down and it can't be used.
 
 `service_is_down`: When set to true, will force all user to see a "Service is Down" page on any page of the app.
 
