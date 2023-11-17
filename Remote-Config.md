@@ -1,4 +1,3 @@
-# Remote config
 Remote configs are used to provide custom easy change to config of the app without impacting a new deployment.
 
 ## Chatbot
