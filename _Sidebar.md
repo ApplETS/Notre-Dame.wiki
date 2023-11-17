@@ -4,7 +4,7 @@
 
 [Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
 
-[Build Flavors :cookie:](https://github.com/ApplETS/Notre-Dame/wiki/Build-flavors)
+[Remote config 📃](https://github.com/ApplETS/Notre-Dame/wiki/Remote-Config)
 
 How To :
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
