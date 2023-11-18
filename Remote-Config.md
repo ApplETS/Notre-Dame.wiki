@@ -1,7 +1,7 @@
 Remote configs are used to provide customized changes to specific configurations of the app without requiring a new deployment.
 
 ## Chatbot
-Two configs are needed for making _kommunicate_ work: `chatbot_app_id` and `chatbot_bot_id`. The two values need to be provided by STI school service.
+Two configs are needed for making _kommunicate_ work: `chatbot_app_id` and `chatbot_bot_id`. The two values need to be provided by [STI school service](https://www.etsmtl.ca/activites-et-services-aux-etudiants/soutiens-documentaire-technologique-et-entrepreneurial/soutien-technologique).
 
 ## Dashboard broadcast
 
