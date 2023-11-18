@@ -8,7 +8,7 @@ Two configs are needed for making _kommunicate_ work: `chatbot_app_id` and `chat
 To add a broadcast dashboard message, specify:
 
 - `dashboard_message_type`: One of the following types can be provided: `info`, `warning`, `alert`, `link`. The type allows the icon used to be changed.
-- `dashboard_message_color`: Any color provided as an hexdecimal value with ARGB value. Example, `0xff347fc4`
+- `dashboard_message_color`: Any color provided as an hexadecimal value with ARGB value. Example, `0xff347fc4`
 - `dashboard_message_title_en`: A title that will show at the top of the card (English version)
 - `dashboard_message_en`: The content of the card to show (English version)
 - `dashboard_message_title_fr`: A title that will show at the top of the card (French version)
