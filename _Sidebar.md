@@ -1,19 +1,17 @@
 [Home](https://github.com/ApplETS/Notre-Dame/wiki)
 
-[Installation](https://github.com/ApplETS/Notre-Dame/wiki/Installation)
+### 🚀 Pour Démarrer
+- [Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
+- [Installation](https://github.com/ApplETS/Notre-Dame/wiki/Installation)
+- [Architecture Générale](https://github.com/ApplETS/Notre-Dame/wiki/Architecture-(haut-niveau))
+- [Structure du Projet](https://github.com/ApplETS/Notre-Dame/wiki/Structure-du-projet)
 
-[Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
+### 🏛️ Couches de l'Application
+- [Couche Présentation](https://github.com/ApplETS/Notre-Dame/wiki/Couche-pr%C3%A9sentation)
+- [Couche Domaine](https://github.com/ApplETS/Notre-Dame/wiki/Couche-domaine)
+- [Couche Données](https://github.com/ApplETS/Notre-Dame/wiki/Couche-donn%C3%A9es)
 
-[Architecture](https://github.com/ApplETS/Notre-Dame/wiki/Architecture-(haut-niveau))
-  - [Structure du projet](https://github.com/ApplETS/Notre-Dame/wiki/Structure-du-projet)
-  - [Couche Présentation](https://github.com/ApplETS/Notre-Dame/wiki/Couche-pr%C3%A9sentation)
-  - [Couche Domaine](https://github.com/ApplETS/Notre-Dame/wiki/Couche-domaine)
-  - [Couche Données](https://github.com/ApplETS/Notre-Dame/wiki/Couche-donn%C3%A9es)
-  - [Dépendances](https://github.com/ApplETS/Notre-Dame/wiki/D%C3%A9pendances)
-
-[Troubleshooting](https://github.com/ApplETS/Notre-Dame/wiki/Troubleshooting)
-
-How To :
+### 🔧 Concepts Clés
 - [Créer des tests](https://github.com/ApplETS/Notre-Dame/wiki/Tests)
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
 - [Widget test :test_tube:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
@@ -21,3 +19,7 @@ How To :
 - [Remote config 📃](https://github.com/ApplETS/Notre-Dame/wiki/Remote-Config)
 - [Continuous integration](https://github.com/ApplETS/Notre-Dame/wiki/Continuous-integration)
 - [Dependency injection](https://github.com/ApplETS/Notre-Dame/wiki/Dependency-injection)
+
+### 📚 Ressources Techniques
+- [Dépendances](https://github.com/ApplETS/Notre-Dame/wiki/D%C3%A9pendances)
+- [Troubleshooting](https://github.com/ApplETS/Notre-Dame/wiki/Troubleshooting)
