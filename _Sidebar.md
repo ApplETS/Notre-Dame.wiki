@@ -4,10 +4,11 @@
 
 [Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
 
-[Remote config 📃](https://github.com/ApplETS/Notre-Dame/wiki/Remote-Config)
+[Architecture] (https://github.com/ApplETS/Notre-Dame/wiki/Architecture-(haut-niveau))
 
 How To :
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
 - [Animate with Rive](https://github.com/ApplETS/Notre-Dame/wiki/How-to-animate-with-rive)
 - [Widget test :test_tube:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
 - [Build manually the application in release mode](https://github.com/ApplETS/Notre-Dame/wiki/How-to-build-and-release-the-application-manually)
+- [Remote config 📃](https://github.com/ApplETS/Notre-Dame/wiki/Remote-Config)
