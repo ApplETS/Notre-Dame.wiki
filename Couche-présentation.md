@@ -68,8 +68,6 @@ ui/schedule/
 
 Les **Views** sont les écrans de l'application.
 
----
-
 ## 🧩 Widgets Réutilisables
 
 Les **Widgets** sont des composants réutilisables qui composent des views.
@@ -79,8 +77,6 @@ Les **Widgets** sont des composants réutilisables qui composent des views.
 ## 🏛️ ViewModels
 
 Les **ViewModels** gèrent la **logique d'affichage** et l'**état local**.
-
----
 
 ### Principes du ViewModel
 
