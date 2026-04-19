@@ -62,10 +62,6 @@ Vous pouvez trouver dans le dossier `.githooks` l'ensemble des hooks pour git. P
 git config core.hooksPath .githooks
 ```
 
-## Comment renouveler les certificats Apple
-
-Suivre la procédure de ce [répertoire](https://github.com/ApplETS/fastlane-ios-certificates/blob/master/README.md), accessible uniquement par les groupes admin et devops.
-
 ## Comment contribuer au projet
 
 Vous pouvez contribuer au projet en suivant les instructions de ce [document](CONTRIBUTING.fr.md)
