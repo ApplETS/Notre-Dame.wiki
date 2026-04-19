@@ -89,6 +89,19 @@ Return to ViewModel
    - Sécurisé (encrypté)
    - Tokens et données sensibles
 
+## ✅ Checklist pour Nouveau Repository
+
+- [ ] Interface claire et simple
+- [ ] Gestion des erreurs avec exceptions métier
+- [ ] Transformation DTO → Entity
+- [ ] Caching quand approprié
+- [ ] Logging des appels API
+- [ ] Timeouts configurés
+- [ ] Retry logic pour réseau instable
+- [ ] Tests unitaires avec mocks
+- [ ] Documentation
+---
+
 ---
 
 ## Services du projet
@@ -121,19 +134,6 @@ Client HTTP pour l'API Signets (données académiques). Voir la [documentation d
 | NavigationService | Navigation centralisée | Navigator |
 | LaunchUrlService | Ouvrir URLs | UrlLauncher |
 | InAppReviewService | Évaluation app | InAppReview |
-
-## ✅ Checklist pour Nouveau Repository
-
-- [ ] Interface claire et simple
-- [ ] Gestion des erreurs avec exceptions métier
-- [ ] Transformation DTO → Entity
-- [ ] Caching quand approprié
-- [ ] Logging des appels API
-- [ ] Timeouts configurés
-- [ ] Retry logic pour réseau instable
-- [ ] Tests unitaires avec mocks
-- [ ] Documentation
----
 
 ## 🔌 Dépendances Clés
 
