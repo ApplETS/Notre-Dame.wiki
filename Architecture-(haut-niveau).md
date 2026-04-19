@@ -105,6 +105,7 @@ Chaque couche peut être testée indépendamment:
 
 ## 🛡️ Avantages de cette Architecture
 
+✅ **Simplicité**: cette architecture permet une courbe d'apprentissage douce pour les nouveaux développeurs
 ✅ **Testabilité** : Chaque couche peut être testée indépendamment  
 ✅ **Maintenabilité** : Code bien organisé et facile à naviguer  
 ✅ **Scalabilité** : Facile d'ajouter de nouvelles fonctionnalités  
