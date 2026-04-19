@@ -11,6 +11,8 @@
   - [Couche Données](https://github.com/ApplETS/Notre-Dame/wiki/Couche-donn%C3%A9es)
   - [Dépendances](https://github.com/ApplETS/Notre-Dame/wiki/D%C3%A9pendances)
 
+[Troubleshooting](https://github.com/ApplETS/Notre-Dame/wiki/Troubleshooting)
+
 How To :
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
 - [Widget test :test_tube:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
