@@ -4,7 +4,7 @@
 
 [Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
 
-[Architecture] (https://github.com/ApplETS/Notre-Dame/wiki/Architecture-(haut-niveau))
+[Architecture](https://github.com/ApplETS/Notre-Dame/wiki/Architecture-(haut-niveau))
 
 How To :
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
