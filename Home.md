@@ -8,4 +8,9 @@ Sur ce wiki, nous expliquerons comment nous développons ÉTS Mobile (alias Notr
 
 ### Architecture du projet ℹ️
 
-Notre-Dame a été conçu en utilisant l’architecture *stacked* de Flutter. Le tutoriel suivant : [https://www.filledstacks.com/post/flutter-and-provider-architecture-using-stacked/](https://www.filledstacks.com/post/flutter-and-provider-architecture-using-stacked/) ainsi que la page [https://pub.dev/packages/stacked](https://pub.dev/packages/stacked) constituent d’excellentes ressources à consulter avant de se plonger dans le projet.
+Notre-Dame a été conçu en utilisant l’architecture *stacked* de Flutter.
+
+Les tutoriels suivants constituent d’excellentes ressources à consulter avant de se plonger dans le projet:
+- [Flutter architecture](https://docs.flutter.dev/app-architecture)
+- [Provider architecture using stacked](https://www.filledstacks.com/post/flutter-and-provider-architecture-using-stacked/)
+- [Stacked](https://pub.dev/packages/stacked)
