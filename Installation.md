@@ -1,15 +1,3 @@
-Ce projet concrétise la quatrième version de l'application mobile ÉTSMobile pour Android et iOS. Il
-s'agit du portail principal entre l'utilisateur et
-l'[École de technologie supérieure (ÉTS)](https://www.etsmtl.ca/) sur appareils mobiles. ÉTSMobile
-est un projet open-source développé par les membres du club
-étudiant [ApplETS](https://clubapplets.ca/). L'application offre notamment :
-
-* L'accès aux notes d'évaluations
-* L'accès aux horaires de cours
-* Et bien plus...
-
-<ins>_Note: This guide is also available in: [English](README.md)_<ins/>
-
 ## Technologies utilisées
 
 * Flutter [[Accueil](https://docs.flutter.dev) |
