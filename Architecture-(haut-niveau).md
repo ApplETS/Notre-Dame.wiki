@@ -4,18 +4,22 @@ Le projet suit une architecture **model-view-viewmodel**, tel que défini dans l
 
 ```
 ┌─────────────────────────────────────────────┐
-│            Présentation (UI Layer)          │
-│  Views, ViewModels, Widgets, Navigation     │
+│            Views (UI Layer)                 │
+│          Affichage des pages                │
 ├─────────────────────────────────────────────┤
-│          Métier (Domain Layer)              │
-│      Entities, Models, Constants            │
+│              View Models                    │
+│          Logique d'affichage                │
 ├─────────────────────────────────────────────┤
-│           Données (Data Layer)              │
-│  Repositories, Services, Models API         │
+│               Repository                    │
+│          Logique sur les données            │
 ├─────────────────────────────────────────────┤
-│         Infrastructure External             │
-│    APIs, Bases de données, Firebase         │
+│                Services                     │
+│            Accès aux données                │
 └─────────────────────────────────────────────┘
 ```
 
-La 
+Les couches sont séparées en fonction de leur responsabilité:
+- **Views:** responsable pour présenter les données aux utilisateurs et effectuer les interractions. Celle-ci est séparée en deux parties:
+- **View Models:** Expose les propriétés affichées et les commandes de l’interface Utilisateur (UI)
+- **Repositories:** gère la mutation des données, la gestion du cache et la logique de rééssaie
+- **Services:** abstraction des APIs externes, cette couche ne contient pas d'état
