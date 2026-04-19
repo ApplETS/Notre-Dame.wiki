@@ -20,3 +20,4 @@ How To :
 - [Build manually the application in release mode](https://github.com/ApplETS/Notre-Dame/wiki/How-to-build-and-release-the-application-manually)
 - [Remote config 📃](https://github.com/ApplETS/Notre-Dame/wiki/Remote-Config)
 - [Continuous integration](https://github.com/ApplETS/Notre-Dame/wiki/Continuous-integration)
+- [Dependency injection](https://github.com/ApplETS/Notre-Dame/wiki/Dependency-injection)
