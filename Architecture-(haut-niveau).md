@@ -1,6 +1,6 @@
 ## 🏗️ Architecture Générale (Vue Rapide)
 
-Le projet suit une architecture **model-view-viewmodel** avec séparation claire entre :
+Le projet suit une architecture **model-view-viewmodel**, tel que défini dans la [documentation Flutter](https://docs.flutter.dev/app-architecture/guide#mvvm) avec séparation claire entre :
 
 ```
 ┌─────────────────────────────────────────────┐
@@ -17,3 +17,5 @@ Le projet suit une architecture **model-view-viewmodel** avec séparation claire
 │    APIs, Bases de données, Firebase         │
 └─────────────────────────────────────────────┘
 ```
+
+La 
