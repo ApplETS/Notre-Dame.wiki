@@ -4,6 +4,10 @@ Résolutions aux problèmes courants rencontrés lors du développement.
 
 ---
 
+## Renouveler les certificats Apple
+
+Suivre la procédure de ce [répertoire](https://github.com/ApplETS/fastlane-ios-certificates/blob/master/README.md), accessible uniquement par les groupes admin et devops.
+
 ## ❌ Erreurs de Build
 
 ### \"Package not found\" / \"Import error\"
