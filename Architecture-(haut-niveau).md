@@ -1,6 +1,6 @@
 ## 🏗️ Architecture Générale (Vue Rapide)
 
-Le projet suit une architecture **model-view-viewmodel avec séparation claire entre :
+Le projet suit une architecture **model-view-viewmodel** avec séparation claire entre :
 
 ```
 ┌─────────────────────────────────────────────┐
