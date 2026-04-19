@@ -14,6 +14,7 @@
 [Troubleshooting](https://github.com/ApplETS/Notre-Dame/wiki/Troubleshooting)
 
 How To :
+- [Créer des tests](https://github.com/ApplETS/Notre-Dame/wiki/Tests)
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
 - [Widget test :test_tube:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
 - [Build manually the application in release mode](https://github.com/ApplETS/Notre-Dame/wiki/How-to-build-and-release-the-application-manually)
