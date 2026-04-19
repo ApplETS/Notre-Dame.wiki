@@ -6,6 +6,27 @@
 
 Sur ce wiki, nous expliquerons comment nous développons ÉTS Mobile (alias Notre-Dame), ainsi que la manière de le maintenir.
 
+### Caractéristiques Principales
+- ✅ Gestion d'emploi du temps (Schedule)
+- ✅ Consultation des notes (Grades)
+- ✅ Actualités et événements (News & Events)
+- ✅ Gestion des profils utilisateurs (Student Profile)
+- ✅ Intégrations externes (Signets API, Hello API)
+- ✅ Support bilingue (FR/EN)
+- ✅ Analytics et Crash Reporting (Firebase)
+- ✅ Authentification Sécurisée (MSAL)
+
+### Stack Technologique
+- **Framework**: Flutter (Mobile cross-platform)
+- **Langage**: Dart 3.9+
+- **Gestion d'État**: Provider + Stacked
+- **Injection de Dépendances**: GetIt
+- **API HTTP**: Dio + Retrofit
+- **Backend**: Signets API, Hello API (Microsoft Graph)
+- **Cloud**: Firebase (Analytics, Crashlytics, Remote Config)
+- **Authentification**: MSAL Auth
+- **Stockage Local**: SharedPreferences, FlutterSecureStorage
+
 ### Architecture du projet ℹ️
 
 Notre-Dame a été conçu en utilisant l’architecture *stacked* de Flutter.
