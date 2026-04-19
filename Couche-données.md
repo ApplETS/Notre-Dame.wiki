@@ -118,6 +118,7 @@ Services
 ### 🌐 SignetsClientService - API Signets
 
 Client HTTP pour l'API Signets (données académiques). Voir la [documentation de l'API](https://etsmtl365-my.sharepoint.com/:b:/r/personal/applets_ens_etsmtl_ca/Documents/ApplETS/Projets/D%C3%A9veloppement/Notre-Dame/Documentation%20-%20ETSMobileAPI.pdf?csf=1&web=1&e=JppabW) (disponible uniquement pour les membres du club)
+
 ---
 
 ### 📊 Vue d'Ensemble des Services
