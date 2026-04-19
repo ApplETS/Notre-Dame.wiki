@@ -9,6 +9,7 @@
   - [Couche Présentation](https://github.com/ApplETS/Notre-Dame/wiki/Couche-pr%C3%A9sentation)
   - [Couche Domaine](https://github.com/ApplETS/Notre-Dame/wiki/Couche-domaine)
   - [Couche Données](https://github.com/ApplETS/Notre-Dame/wiki/Couche-donn%C3%A9es)
+  - [Dépendances](https://github.com/ApplETS/Notre-Dame/wiki/D%C3%A9pendances)
 
 How To :
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
