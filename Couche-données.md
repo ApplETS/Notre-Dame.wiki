@@ -91,6 +91,37 @@ Return to ViewModel
 
 ---
 
+## Services du projet
+```
+Services
+├── Authentication      (AuthService, MSALAuth)
+├── APIs               (SignetsClientService, HelloService)
+├── Firebase           (AnalyticsService, RemoteConfigService)
+├── Local Storage      (PreferencesService, CacheService)
+├── Navigation         (NavigationService)
+└── Utils              (LaunchUrlService, InAppReviewService)
+```
+
+### 🌐 SignetsClientService - API Signets
+
+Client HTTP pour l'API Signets (données académiques). Voir la [documentation de l'API](https://etsmtl365-my.sharepoint.com/:b:/r/personal/applets_ens_etsmtl_ca/Documents/ApplETS/Projets/D%C3%A9veloppement/Notre-Dame/Documentation%20-%20ETSMobileAPI.pdf?csf=1&web=1&e=JppabW) (disponible uniquement pour les membres du club)
+---
+
+### 📊 Vue d'Ensemble des Services
+
+| Service | Responsabilité | Dépend de |
+|---------|-----------------|-----------|
+| AuthService | Authentification MSAL | FlutterSecureStorage, MSALAuth |
+| AnalyticsService | Suivi Firebase | FirebaseAnalytics |
+| RemoteConfigService | Config distante | FirebaseRemoteConfig |
+| CacheService | Cache en mémoire | Rien |
+| PreferencesService | Préférences locales | SharedPreferences |
+| SignetsClientService | API Signets | Dio, AuthService |
+| HelloService | API Hello (News) | Dio |
+| NavigationService | Navigation centralisée | Navigator |
+| LaunchUrlService | Ouvrir URLs | UrlLauncher |
+| InAppReviewService | Évaluation app | InAppReview |
+
 ## ✅ Checklist pour Nouveau Repository
 
 - [ ] Interface claire et simple
