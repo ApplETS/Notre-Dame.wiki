@@ -77,6 +77,31 @@ flutter run -d device_id --debug
 flutter run -d device_id --release
 ```
 
+## 🛠️ Commandes Utiles
+
+```bash
+# Analyser le code
+flutter analyze
+
+# Formater le code
+dart format lib/
+
+# Générer le code
+flutter pub run build_runner build --delete-conflicting-outputs
+
+# Exécuter les tests
+flutter test
+
+# Exécuter les tests avec coverage
+flutter test --coverage
+
+# Nettoyer le cache
+flutter clean
+
+# Mettre à jour les dépendances
+flutter pub upgrade
+```
+
 ## Git hooks
 
 Vous pouvez trouver dans le dossier `.githooks` l'ensemble des hooks pour git. Pour configurer git afin d'utiliser ce dossier, saisir la commande suivante:
