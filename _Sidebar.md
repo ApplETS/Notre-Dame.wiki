@@ -5,6 +5,7 @@
 [Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
 
 [Architecture](https://github.com/ApplETS/Notre-Dame/wiki/Architecture-(haut-niveau))
+  - [Structure du projet](https://github.com/ApplETS/Notre-Dame/wiki/Structure-du-projet)
   - [Couche Présentation](https://github.com/ApplETS/Notre-Dame/wiki/Couche-pr%C3%A9sentation)
   - [Couche Domaine](https://github.com/ApplETS/Notre-Dame/wiki/Couche-domaine)
   - [Couche données](https://github.com/ApplETS/Notre-Dame/wiki/Couche-donn%C3%A9es)
