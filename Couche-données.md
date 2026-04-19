@@ -53,9 +53,11 @@ Data Layer
 ### BaseStreamRepository
 
 Repository de base pour l'accès aux APIs. BaseStreamRepository s'occupe des fonctions suivantes:
-- L'accès à l'API SignÉTS Mobile
-- Gestion de la concurrence des appels APIs
-- Gestion de la cache
+- Lit la cache
+- Appelle l'API SignÉTS Mobile
+- Gère les erreurs et le retry
+- Synchronise les accès concurrents
+- Notifie l'UI via un stream
 
 ## 💾 Caching Strategy
 
