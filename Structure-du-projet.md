@@ -88,7 +88,6 @@ data/
 - Abstraire les détails d'implémentation (Repository Pattern)
 - Gérer le caching
 - Transformer les DTOs en entités métier
-```
 
 ---
 
