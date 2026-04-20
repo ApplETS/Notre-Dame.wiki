@@ -22,7 +22,7 @@ Sur ce wiki, nous expliquerons comment nous développons ÉTS Mobile (alias Notr
 - **Gestion d'État**: Provider + Stacked
 - **Injection de Dépendances**: GetIt
 - **API HTTP**: Dio + Retrofit
-- **Backend**: Signets API, Hello API (Microsoft Graph)
+- **Backend**: Signets API, Hello API (Babillard)
 - **Cloud**: Firebase (Analytics, Crashlytics, Remote Config)
 - **Authentification**: MSAL Auth
 - **Stockage Local**: SharedPreferences, FlutterSecureStorage
