@@ -4,7 +4,7 @@
 
 Les secrets au niveau du développement sont stockés dans le dossier [encryptedFiles](https://github.com/ApplETS/Notre-Dame/tree/master/encryptedFiles)
 
-Les clés de décryptage sont stockés dans [env_variables](https://etsmtl365-my.sharepoint.com/:u:/r/personal/applets_ens_etsmtl_ca/Documents/ApplETS/Projets/D%C3%A9veloppement/Notre-Dame/Variables%20d%27environnement/env_variables.sh?csf=1&web=1&e=UP1Y4b)qui contient les secrets.
+Les clés de décryptage sont stockés dans [env_variables](https://etsmtl365-my.sharepoint.com/:u:/r/personal/applets_ens_etsmtl_ca/Documents/ApplETS/Projets/D%C3%A9veloppement/Notre-Dame/Variables%20d%27environnement/env_variables.sh?csf=1&web=1&e=UP1Y4b) qui contient les secrets.
 
 Ce fichier est décripté par le script [decrypt.sh](https://github.com/ApplETS/Notre-Dame/blob/master/scripts/decrypt.sh)
 
