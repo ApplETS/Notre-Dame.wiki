@@ -35,6 +35,7 @@ Les tutoriels suivants constituent d’excellentes ressources à consulter avant
 - [Flutter architecture](https://docs.flutter.dev/app-architecture)
 - [Provider architecture using stacked](https://www.filledstacks.com/post/flutter-and-provider-architecture-using-stacked/)
 - [Stacked](https://pub.dev/packages/stacked)
+[Home](https://github.com/ApplETS/Notre-Dame/wiki)
 
 ### 🚀 Pour Démarrer
 - [Application Flow](https://github.com/ApplETS/Notre-Dame/wiki/Application-flow)
@@ -50,6 +51,7 @@ Les tutoriels suivants constituent d’excellentes ressources à consulter avant
 ### 🔧 Concepts Clés
 - [Conventions de code](https://github.com/ApplETS/Notre-Dame/wiki/Convention-de-code)
 - [Créer des tests](https://github.com/ApplETS/Notre-Dame/wiki/Tests)
+- [Gestion des secrets](https://github.com/ApplETS/Notre-Dame/wiki/Gestion-des-secrets)
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
 - [Widget test :test_tube:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
 - [Build manually the application in release mode](https://github.com/ApplETS/Notre-Dame/wiki/How-to-build-and-release-the-application-manually)
