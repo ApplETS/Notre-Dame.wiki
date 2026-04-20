@@ -271,6 +271,7 @@ open coverage/html/index.html
 ```yaml
 # .gitignore
 coverage/
+```
 
 ---
 
