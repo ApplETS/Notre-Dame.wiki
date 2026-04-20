@@ -21,7 +21,6 @@ notredame/
 ├── analysis_options.yaml     # Configuration Dart/Flutter Lint
 ├── l10n.yaml                 # Configuration localisation
 ├── docs/                     # Documentation
-│   └── wiki/                 # Cette documentation!
 └── scripts/                  # Scripts utilitaires
 ```
 
