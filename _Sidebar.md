@@ -12,6 +12,7 @@
 - [Couche Données](https://github.com/ApplETS/Notre-Dame/wiki/Couche-donn%C3%A9es)
 
 ### 🔧 Concepts Clés
+- [Conventions de code](https://github.com/ApplETS/Notre-Dame/wiki/Convention-de-code)
 - [Créer des tests](https://github.com/ApplETS/Notre-Dame/wiki/Tests)
 - [ i18n :canada: :fr: :us:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-i18n)
 - [Widget test :test_tube:](https://github.com/ApplETS/Notre-Dame/wiki/How-to-Widget-Test-(Work-In-Progress))
