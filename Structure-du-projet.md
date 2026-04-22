@@ -220,3 +220,4 @@ External (Signets API, Firebase)
    ```dart
    lib/router.dart  // Ajouter case dans generateRoute()
    ```
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
