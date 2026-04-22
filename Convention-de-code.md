@@ -379,3 +379,5 @@ flutter test --coverage
 | Const | Par défaut | Autant que possible |
 | Null Safety | Strict | ? et ! correctement |
 | Lignes | Max 100 chars | |
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
