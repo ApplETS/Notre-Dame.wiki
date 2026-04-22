@@ -60,3 +60,5 @@ domain/
 - [ ] Zéro dépendance externe
 
 ---
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
