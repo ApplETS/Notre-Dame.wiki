@@ -113,3 +113,5 @@ git config core.hooksPath .githooks
 ## Comment contribuer au projet
 
 Vous pouvez contribuer au projet en suivant les instructions de ce [document](CONTRIBUTING.fr.md)
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
