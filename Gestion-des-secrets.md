@@ -19,3 +19,5 @@
 - Vérifier que les fichiers sensibles sont exclus du contrôle de version.
 - Restreindre l’accès aux clés de décryptage aux personnes autorisées seulement.
 - Préférer des secrets gérés et chiffrés plutôt que des valeurs codées en dur.
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
