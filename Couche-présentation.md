@@ -98,3 +98,5 @@ Les **ViewModels** gèrent la **logique d'affichage** et l'**état local**.
 - [ ] Interactions utilisateur bien gérées
 - [ ] Tests unitaires
 - [ ] Documentation
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
