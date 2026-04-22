@@ -119,3 +119,5 @@ Chaque couche peut être testée indépendamment:
 - [Couche Présentation](https://github.com/ApplETS/Notre-Dame/wiki/Couche-pr%C3%A9sentation)
 - [Couche Domaine](https://github.com/ApplETS/Notre-Dame/wiki/Couche-domaine)
 - [Couche données](https://github.com/ApplETS/Notre-Dame/wiki/Couche-donn%C3%A9es)
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
