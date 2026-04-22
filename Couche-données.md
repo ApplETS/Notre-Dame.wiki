@@ -143,3 +143,5 @@ Client HTTP pour l'API Signets (données académiques). Voir la [documentation d
 - **SharedPreferences** : Stockage simple
 - **FlutterSecureStorage** : Stockage sécurisé
 - **Firebase** : Analytics, Crashlytics, RemoteConfig
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
