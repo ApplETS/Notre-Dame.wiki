@@ -395,3 +395,5 @@ void main() {
 - [ ] Tous les tests passent
 - [ ] Code lintless (`flutter analyze`)
 - [ ] Pas de warnings
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
