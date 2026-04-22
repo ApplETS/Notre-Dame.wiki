@@ -62,3 +62,5 @@ Les tutoriels suivants constituent d’excellentes ressources à consulter avant
 ### 📚 Ressources Techniques
 - [Dépendances](https://github.com/ApplETS/Notre-Dame/wiki/D%C3%A9pendances)
 - [Troubleshooting](https://github.com/ApplETS/Notre-Dame/wiki/Troubleshooting)
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
