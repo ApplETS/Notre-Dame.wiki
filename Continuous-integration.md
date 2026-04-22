@@ -178,3 +178,5 @@ flutter pub run build_runner build --delete-conflicting-outputs
 - GitHub Actions → onglet `Actions`
 - Workflow concerné : `Development workflow` ou `Master workflow`
 - Job concerné : `testing`, `build`, `coverage`, `create_pre_release`
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
