@@ -144,3 +144,5 @@
 - **Minimiser les dépendances** : Seulement les nécessaires
 - **Rester à jour** : mettre à jour les versions regullièrement
 - **Tester après update** : Nouvelles dépendances peuvent casser l'app
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
