@@ -128,3 +128,5 @@ Future<void> main() async {
 - [ ] Tester avec des mocks
 - [ ] Documenter la dépendance
 - [ ] Éviter les dépendances circulaires
+
+> Cette page a été en partie générée avec l'aide de Claude Haiku 4.5
